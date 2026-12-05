@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.0/KafeStokTakip-1.2.0.apk",
-  "sha256": "6c6e6c1cff02fd531d311fddb663b7beb3e13695fe7f04321cda21f91ce28bd8",
-  "notes": "Yeni sürüm çıkınca uygulama açılışta haber verir; tek dokunuşla güncellenir."
+  "version": "1.2.1",
+  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.1/KafeStokTakip-1.2.1.apk",
+  "sha256": "894e61f5e536c7576c1702c44df14cf3361e594ac7ffb7230adbc8e6b6220a52",
+  "notes": "Yeni sürüm çıkınca telefona bildirim gelir. Güncelleme indirme sorunları düzeltildi."
 }
