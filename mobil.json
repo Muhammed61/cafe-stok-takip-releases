@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.2/KafeStokTakip-1.2.2.apk",
-  "sha256": "79063ce5de54babf96799b6ac17fea2e32b090c298a36a18979af54f4a1a4fcb",
-  "notes": "Evden (internetten) kasaya bağlanma: kasada Ayarlar → Uzaktan erişim açıkken, bağlanma ekranında \"Adresi gir\" deyip uzaktan erişim adresini (ör. kasa.kafeniz.com) ve kodu yazın. Evden sadece yönetici ve müdür girebilir."
+  "version": "1.2.3",
+  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.3/KafeStokTakip-1.2.3.apk",
+  "sha256": "bf9e331064044bfec7d710932c7ce8e01485b5013e63a5668a0ababd48e414ab",
+  "notes": "Güncelleme uyarısı artık her ekranda çıkar: kasaya bağlanmadan ya da giriş yapmadan da \"Yeni sürüm var\" penceresi ve altta \"Güncelle\" şeridi görünür."
 }
