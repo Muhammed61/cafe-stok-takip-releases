@@ -1,6 +1,6 @@
 {
-  "version": "1.2.5",
-  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.5/KafeStokTakip-1.2.5.apk",
-  "sha256": "842f35586df3fdb30a8387d23d4d5d5212da5334748b838d383f89f75d1cf964",
-  "notes": "Sipariş iptal edilirken ve siparişten ürün silinirken artık neden yazılıyor; neden siparişin geçmişinde ve detayında görünüyor. Raporların en altında her garsonun hangi üründen kaç adet sattığı listeleniyor. Kasadaki programın 1.0.23 sürümünde olması gerekir."
+  "version": "1.2.6",
+  "apk": "https://github.com/Muhammed61/cafe-stok-takip-releases/releases/download/mobil-1.2.6/KafeStokTakip-1.2.6.apk",
+  "sha256": "29114ba66516317a97098c65a39448bd1a6b7a0cba48b46b9e654bb678a48e4d",
+  "notes": "Raporlar'a yeni İptaller sekmesi geldi: iptal edilen siparişler ve silinen ürünler, nedenleri, en çok silinen ürünler ve kimin yaptığıyla birlikte tek yerde. Kasadaki programın 1.0.24 sürümünde olması gerekir."
 }
